@@ -58,12 +58,18 @@ anymore. For new topics, see "Where to look next" below.
 ## Where to look next (once the list above is exhausted)
 
 - More suburb-specific "common problems" posts: `functions.php`'s
-  `GP_AREAS` list (line ~74) has 41 served suburbs, only 7 have a
-  dedicated post so far (Alberton, Boksburg, Edenvale, Brakpan, Benoni,
-  Kempton Park, Germiston as of 2026-11-20). Bias toward suburbs with
-  real tracked-keyword activity in
+  `GP_AREAS` list (line ~74) has 41 served suburbs, 11 have a dedicated
+  post so far (Alberton, Boksburg, Edenvale, Brakpan, Benoni, Kempton
+  Park, Germiston, Raceview, Northmead, Lakefield, Helderwyk as of
+  2026-12-06 — the last 4 added as a catch-up run after missed
+  Tue/Fri firings, picked specifically because
+  `monthly-log.csv` showed them with real, newly-ranking tracked
+  keywords that quarter). Bias toward suburbs with real tracked-keyword
+  activity in
   `.claude/keyword-tracking/sites/brackendownsplumber/monthly-log.csv`
-  (e.g. Springs has tracked keywords) over picking blind.
+  over picking blind — Rynfield, Farrarmere, Edenglen and Marais Steyn
+  Park also showed strong tracked-keyword activity as of the
+  2026-12-03 log entry and are good next candidates.
 - Seasonal refreshes: existing winter-heavy topics (burst pipes, load
   shedding/geyser) could get a second pass each year rather than being
   "done forever" — but don't duplicate near-identical angles, find a
