@@ -18,7 +18,19 @@ that trigger for the pattern; a matching one exists for this site too).
 2. Pick from the **topic backlog** below, or a genuinely new angle.
 3. Append a row to `calendar.csv` the moment the post is published.
 
-## Topic backlog (untapped as of 2026-08-12)
+## Topic backlog (untapped as of 2026-12-06)
+
+As of 2026-12-06 every explicitly-listed topic below has been published
+(including the suburb-specific and water-crisis items). Posts since
+then have moved past this specific list to adjacent, genuinely useful
+topics in the same territory: Centurion/Pretoria suburb coverage, the
+Johannesburg/Pretoria non-revenue-water & tariff angle, septic/
+conservancy tanks for plot areas, and stormwater/French drains. When
+this list is next exhausted, look for more underserved suburbs in
+functions.php's `gp_area_region()` list (sticking to Midrand/Centurion/
+Sandton/Johannesburg — not the joburg-south, west-rand or east-rand
+buckets, which overlap other sites' territory) or adjacent practical
+topics not yet covered on either this site or brackendownsplumber.
 
 247plumbersgp serves Midrand/Johannesburg/Pretoria (Gauteng) — keep local
 references to that area, not Alberton/East Rand (that's
