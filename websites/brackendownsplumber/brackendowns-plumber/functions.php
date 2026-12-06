@@ -333,12 +333,23 @@ function gp_build_page_title() {
         // "...Lasts Long..."), producing a genuinely broken-looking <title> tag.
         // Same bug found and fixed on 247plumbersgp's functions.php — snap to the
         // last whole word instead so a shortened title still reads cleanly.
-        // Threshold also tightened to account for the 23-char " | Brackendowns
-        // Plumber" suffix below — the old 50/47 cap didn't factor the suffix in,
-        // so a title right at the cap could still push the full <title> tag past
-        // 65 chars. Keeps the full tag at 58 chars or under.
-        if (mb_strlen($t) > 35) {
-            $cut = mb_substr($t, 0, 32);
+        //
+        // The 35/32 threshold below was then tightened too far: every post in
+        // the "Common Plumbing Problems in <Suburb> Homes" series is 39-46
+        // chars raw, all sharing the identical 29-char "Common Plumbing
+        // Problems in " prefix. A 32-char cut landed inside that shared
+        // prefix for every single one of them, so all 8 (and counting)
+        // suburb posts rendered the exact same truncated <title> tag —
+        // "Common Plumbing Problems in... | Brackendowns Plumber" — flagged
+        // as a site-wide duplicate-title issue in Ubersuggest's site audit.
+        // Raised the trigger so none of these need truncating at all (none
+        // exceed 46 chars), while still catching genuinely long titles
+        // elsewhere (several posts were separately flagged as "title tag
+        // too long" at 66-95 chars with the old cap doing nothing for them,
+        // since their stored AIOSEO title was cached before this threshold
+        // existed and was never recomputed).
+        if (mb_strlen($t) > 48) {
+            $cut = mb_substr($t, 0, 44);
             $last_space = mb_strrpos($cut, ' ');
             if ($last_space !== false) $cut = mb_substr($cut, 0, $last_space);
             $t = rtrim($cut, " :-–—") . '...';
@@ -347,6 +358,18 @@ function gp_build_page_title() {
     }
     if ($wp_query->is_page('articles')) {
         return 'Plumbing Articles & Guides | Brackendowns Plumber';
+    }
+    // Neither of these custom-post-type archives (/areas/, /services/) had
+    // any handling here at all, so title fell back to AIOSEO's own default
+    // ("Areas - Brackendowns Plumber", 28 chars — flagged as "title tag too
+    // short") and description fell back to AIOSEO's per-content-type
+    // setting, which for gp_service was apparently never filled in
+    // (flagged as "no meta description", 0 chars, on /services/).
+    if ($wp_query->is_post_type_archive('gp_area')) {
+        return 'Plumbing Areas We Serve | Brackendowns Plumber';
+    }
+    if ($wp_query->is_post_type_archive('gp_service')) {
+        return 'Our Plumbing Services | Brackendowns Plumber';
     }
     // Return empty string instead of wp_get_document_title() — calling
     // wp_get_document_title() here would trigger pre_get_document_title
@@ -397,6 +420,12 @@ function gp_build_meta_description() {
     }
     if ($wp_query->is_page('articles')) {
         return 'Plumbing tips and guides for Brackendowns, Alberton and East Rand homeowners — geysers, leaks, drains and more, from the team at Brackendowns Plumber.';
+    }
+    if ($wp_query->is_post_type_archive('gp_area')) {
+        return 'Every suburb Brackendowns Plumber covers across Alberton and the East Rand — find your area for local plumbing help. Call ' . gp_phone() . '.';
+    }
+    if ($wp_query->is_post_type_archive('gp_service')) {
+        return 'All plumbing services offered by Brackendowns Plumber — geysers, drains, leaks, gutters, maintenance and more. Call ' . gp_phone() . '.';
     }
     return 'PIRB registered plumbers serving Brackendowns and the East Rand. 24/7 emergency plumbing, no call-out fee. Call ' . gp_phone() . '.';
 }
