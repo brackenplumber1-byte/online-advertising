@@ -60,3 +60,246 @@ cse.google.se
 clients1.google.se
 cse.google.ch
 clients1.google.ch
+
+# 2026-12-06 deeper pass: the above Google-CSE list only covered the
+# top ~150 of this site's 265 referring domains by rank. Paging into
+# the rest turned up three more things:
+#
+# (1) 169 more cse.google.<tld>/clients1.google.<tld> variants of the
+# exact same harmless CSE-widget-redirect artifact above -- just
+# country TLDs not seen in the earlier partial pulls. Same non-issue,
+# added here for a complete baseline.
+clients1.google.al
+clients1.google.as
+clients1.google.at
+clients1.google.az
+clients1.google.bg
+clients1.google.bj
+clients1.google.bt
+clients1.google.by
+clients1.google.cf
+clients1.google.ci
+clients1.google.cl
+clients1.google.co.ao
+clients1.google.co.bw
+clients1.google.co.il
+clients1.google.co.ke
+clients1.google.co.mz
+clients1.google.co.nz
+clients1.google.co.tz
+clients1.google.co.ve
+clients1.google.co.za
+clients1.google.co.zm
+clients1.google.com
+clients1.google.com.af
+clients1.google.com.ag
+clients1.google.com.bd
+clients1.google.com.bh
+clients1.google.com.bz
+clients1.google.com.co
+clients1.google.com.ec
+clients1.google.com.et
+clients1.google.com.gh
+clients1.google.com.gi
+clients1.google.com.gt
+clients1.google.com.jm
+clients1.google.com.kw
+clients1.google.com.lb
+clients1.google.com.my
+clients1.google.com.na
+clients1.google.com.ng
+clients1.google.com.ni
+clients1.google.com.om
+clients1.google.com.pe
+clients1.google.com.ph
+clients1.google.com.py
+clients1.google.com.qa
+clients1.google.com.sa
+clients1.google.com.sb
+clients1.google.com.tr
+clients1.google.com.vc
+clients1.google.com.vn
+clients1.google.dj
+clients1.google.dz
+clients1.google.ee
+clients1.google.fi
+clients1.google.ga
+clients1.google.gl
+clients1.google.hr
+clients1.google.ht
+clients1.google.iq
+clients1.google.je
+clients1.google.ki
+clients1.google.lt
+clients1.google.lv
+clients1.google.mg
+clients1.google.mk
+clients1.google.ml
+clients1.google.mu
+clients1.google.nr
+clients1.google.pn
+clients1.google.sc
+clients1.google.si
+clients1.google.sm
+clients1.google.sn
+clients1.google.sr
+clients1.google.td
+clients1.google.tk
+clients1.google.tm
+clients1.google.tn
+cse.google.ac
+cse.google.ad
+cse.google.ae
+cse.google.am
+cse.google.ba
+cse.google.bf
+cse.google.bi
+cse.google.bs
+cse.google.cat
+cse.google.cd
+cse.google.cg
+cse.google.cm
+cse.google.co.ck
+cse.google.co.cr
+cse.google.co.kr
+cse.google.co.ls
+cse.google.co.ma
+cse.google.co.ug
+cse.google.co.uz
+cse.google.co.vi
+cse.google.co.zw
+cse.google.com
+cse.google.com.ai
+cse.google.com.bn
+cse.google.com.bo
+cse.google.com.cu
+cse.google.com.cy
+cse.google.com.do
+cse.google.com.eg
+cse.google.com.fj
+cse.google.com.hk
+cse.google.com.kh
+cse.google.com.ly
+cse.google.com.mm
+cse.google.com.mt
+cse.google.com.nf
+cse.google.com.np
+cse.google.com.pa
+cse.google.com.pg
+cse.google.com.pk
+cse.google.com.pr
+cse.google.com.sg
+cse.google.com.sl
+cse.google.com.sv
+cse.google.com.tj
+cse.google.com.uy
+cse.google.cv
+cse.google.dk
+cse.google.dm
+cse.google.fm
+cse.google.ge
+cse.google.gg
+cse.google.gm
+cse.google.gp
+cse.google.gr
+cse.google.gy
+cse.google.hn
+cse.google.ie
+cse.google.im
+cse.google.is
+cse.google.jo
+cse.google.kg
+cse.google.kz
+cse.google.la
+cse.google.li
+cse.google.lk
+cse.google.lu
+cse.google.md
+cse.google.me
+cse.google.mn
+cse.google.ms
+cse.google.mv
+cse.google.mw
+cse.google.ne
+cse.google.no
+cse.google.nu
+cse.google.ps
+cse.google.ro
+cse.google.rs
+cse.google.rw
+cse.google.sh
+cse.google.sk
+cse.google.so
+cse.google.st
+cse.google.tg
+cse.google.tl
+cse.google.to
+cse.google.tt
+cse.google.vg
+cse.google.vu
+cse.google.ws
+
+# (2) CONFIRMED: the "Premium PBN & Link Building" disposable-domain
+# network already known on the other 4 sites in this portfolio IS
+# present here too -- just far enough down the rank-ordered list
+# (domain_inlink_rank ~52-61 out of 265 ref domains) that the
+# 2026-11-22 top-100/150 check missed it, as flagged at the time.
+# Same exact template: title "Boost your Google rankings with
+# Premium PBN & Link Building", anchor text "buy backlinks online
+# cheap" / "trusted seo authority backlinks...", dofollow, URL
+# pattern /all/<n>/<n>.html. 13 domains found, several first-seen as
+# recently as late Nov/early Dec 2026 (ongoing, rotating).
+bisprofit.com
+businesslistingweb.com
+businesstectics.com
+dailywritemagazine.com
+financialnewscrypto.com
+gptrevealed.com
+kanuu5.com
+maripitown.com
+onlyhealthydeals.com
+roofduluthga.com
+ruandabeach.com
+themicrodigits.com
+theminee.com
+
+# (3) Two NEWLY IDENTIFIED (for this project) low-value scraper
+# clusters, both verified independently before being added here:
+#
+# 3a. "SEO domain research" template -- identical page
+# (domain.php?part=2486 / near-identical path), title "High-LevelSEO
+# Practice...", anchor text is just the bare domain, spam_score
+# 35-51. Fetched seo-tip.com live: it's now a parked "domain may be
+# for sale" page -- these are the same disposable-domain pattern as
+# the PBN network, just a different template, mostly already dead.
+backlink.wiki
+domain.gov.mex.com
+knows.monster
+knows.sbs
+seo-tip.com
+seodomains.website
+seol.store
+wants.cfd
+weknow.website
+#
+# 3b. Old comment/scraper-spam network linking to dead 2019-era blog
+# URLs on this site with unrelated "wholesale NFL jerseys" anchor
+# text -- classic low-effort negative-SEO/spam-blog filler, spam_score
+# 5-75. Fetched michelledrycleaners.com live: connection fails (dead
+# domain) -- confirms these are old, mostly-abandoned spam sites, not
+# an active campaign. Included for profile cleanliness.
+acoforecuador.com
+inno-viet.com
+koovnyleps.cf
+marillion.it
+michelledrycleaners.com
+pesonamorowaliutara.info
+sofinefancy.com
+troch.michem.be
+
+# NOT disavowed (checked and ruled genuine/harmless, not spam):
+# bizcommunity.com (same real SA business-directory listing already
+# confirmed legitimate for mondeorplumbingservices), client.paltalk.com
+# and anonym.to (isolated low-spam-score redirect-wrapper artifacts,
+# same harmless category as the Google CSE pattern but single
+# instances -- not worth the file bloat).
