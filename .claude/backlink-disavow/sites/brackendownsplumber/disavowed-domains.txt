@@ -22,3 +22,85 @@ seostrix.com
 currentchron.com
 bisprofit.com
 marketbusinessnewz.com
+
+# 2026-12-06 deeper pass: pulled the full 81-referring-domain list (up
+# from 89 at the 2026-11-22 check -- consistent with disposable domains
+# dying off while new ones register) instead of just the ~60 backlinks
+# sampled before. No Google-CSE-redirect pattern found on this site at
+# all (that pattern is specific to 247plumbersgp) and no sign of the
+# two other new clusters found there either (seo-domain-research
+# template, old jersey-spam scraper network) -- this site's spam
+# exposure is purely the PBN network, just a much bigger slice of it
+# than the original 24-domain baseline caught.
+#
+# 52 more domains matching the exact known PBN template (title "Boost
+# your Google rankings with Premium PBN & Link Building", anchor "...
+# buy backlinks online cheap" / "professional niche edit links...",
+# dofollow, /all/<n>/<n>.html URL pattern):
+a-z-pets.com
+aloysionunes.com
+archive-hu.com
+bestnz-poker-casinoslot.com
+bestwebs123.site
+betulcrime.com
+bharatkabhraman.com
+blogerreviewers.com
+canadapsilocybin.com
+cgpa2percentag.com
+clifflisting.com
+colonrejuvenatorsite.com
+coruzants.com
+deytoncamp.com
+digitalchatni.com
+dupurgeniefr.com
+elrinconcitocofrade.com
+fashionclothingnews.com
+fastlifesite.com
+fletcherrld.com
+homesforsaleoldgreenwichct.com
+hotonlinegaming.com
+jackcardmsword.com
+kkinsider.com
+learnnationwide.com
+lorentius.com
+marinasone.com
+masihnyata.com
+mediaboooster.com
+merrigoldfinance.com
+nitinenterprises.shop
+onlyhealthydeals.com
+onvaxs.com
+plrdownloadshub.com
+primenewsartical.com
+quotesblom.com
+raiseold.com
+reisenweg.com
+shanzytechs.site
+smartstimer.com
+southfwb.com
+startupick.com
+sushimean.com
+techbumppy.com
+texturometer.com
+thedocmag.com
+theerlinnews.com
+themicrodigits.com
+ufabettererm4.com
+vagonite.com
+wecelebrities.com
+wiki-park.com
+
+# 5 disposable "URL shared / website stats / domain report" mini-sites
+# -- a different template (not the PBN page) but the same disposable-
+# domain link-farm category: nofollow, no real content, just a bare
+# domain-name anchor. Low risk (nofollow), included for cleanliness:
+analyticshaven.top
+anchorurl.cloud
+byteshort.xyz
+metamagic.top
+urls-shortener.eu
+
+# NOT disavowed (checked, genuine): tradepages.co.za (real SA business
+# directory listing), tysonsplumbersroodepoort.co.za and
+# 247renovations.co.za (real internal links from this portfolio's own
+# sister sites, not spam).
