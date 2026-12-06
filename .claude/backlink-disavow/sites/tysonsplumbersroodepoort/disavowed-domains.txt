@@ -1,11 +1,33 @@
-# This site's backlink profile was checked earlier in this project and
-# a "Dark Side Links"/Quarterlinks Telegram-channel link-selling spam
-# pattern was found and assessed -- concluded no disavow needed at the
-# time since those links were nofollow (Google already excludes
-# nofollow from authority calculations). The exact domain list from
-# that check isn't retained in this session's context, so it's not
-# reproduced here rather than guessed. The first monthly backlink-spam
-# check for this site should establish a real baseline from a fresh
-# Ubersuggest backlinks pull and check specifically whether the
-# "Premium PBN & Link Building" template network (confirmed on the
-# other 4 sites in this portfolio) has also reached this one.
+# First real baseline check for this site: 2026-12-06. Tiny profile --
+# DA 2, 10 total backlinks, 7 referring domains. Full list pulled and
+# categorized below (Ubersuggest's known data-lag on this specific
+# domain required retrying with a plain order_by instead of
+# one_per_domain before it returned done:true).
+
+# DISAVOWED (1 domain):
+#
+# A dead copycat domain of this exact business's own name/brand
+# (tysonsplumbersroodepoort.com -- note the .com vs the real .co.za),
+# dofollow, spam_score 8, linking back since 2023. DNS no longer
+# resolves (confirmed via live fetch -- the host is gone), so this is
+# an abandoned scraper/squatter domain, not an active threat, but
+# disavowed anyway for profile cleanliness given the brand-copycat
+# naming and spam_score.
+tysonsplumbersroodepoort.com
+
+# NOT disavowed -- already assessed earlier in this project, decision
+# reaffirmed on this pass:
+#
+# The "Dark Side Links"/"Quarterlinks" Telegram-channel link-selling
+# spam network (hwnerds.com, agroinsursas.com, eliotzigmundjazz.com,
+# mony.live, sisgroup.lk -- all pushing the same "join our telegram
+# https://t.me/s/darksidelinks" or "quarterlinks25" anchor text) is
+# present (5 domains) but every single link from this network is
+# nofollow:true. Nofollow links don't pass authority/PageRank, so
+# Google already excludes them from ranking calculations -- disavowing
+# a nofollow link is a no-op. Leaving these alone, as decided
+# previously. Re-check in future months only if any of them start
+# showing up dofollow.
+#
+# NOT spam: https://www.247renovations.co.za/ -- a real link from
+# another business in this same portfolio, genuine and expected.
