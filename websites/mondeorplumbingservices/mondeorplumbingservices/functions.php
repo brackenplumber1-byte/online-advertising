@@ -39,7 +39,11 @@ define('GP_SERVICES', serialize([
     'leak-detection'            => 'Leak Detection',
     'drain-specialists'         => 'Drain Specialists',
     'drain-camera-inspections'  => 'Drain Camera Inspections',
-    'heat-pumps'                => 'Heat Pumps',
+    // 'Heat Pumps' alone produced a 29-char <title> tag ("Heat Pumps |
+    // Mondeor Plumbing"), flagged as "title tag too short" (<30 chars)
+    // in Ubersuggest's site audit -- every other service name here is
+    // comfortably longer. Lengthened to fix without changing the slug.
+    'heat-pumps'                => 'Heat Pump Installation',
     'gas-geyser-installations'  => 'Gas Geyser Supply & Installations',
     'water-filtration'          => 'Water Filtration & Purification Systems',
     'water-backup-tanks'        => 'Water Backup Tanks',
@@ -359,11 +363,18 @@ function gp_build_meta_description() {
     // These two standalone pages fell through to the generic catch-all
     // below with no page-specific handling, so both ended up with the
     // exact same meta description (flagged as a duplicate-description
-    // issue in Ubersuggest's site audit).
-    if ($wp_query->is_page('geyser-repair-vs-replacement')) {
+    // issue in Ubersuggest's site audit). The is_page() checks here
+    // originally matched on slug ('geyser-repair-vs-replacement' /
+    // 'plumbing-emergency-gauteng'), but the live pages' actual slugs
+    // ended up with a "-2" suffix (WordPress auto-appends this when a
+    // page is created a second time under the same intended slug), so
+    // neither check ever matched and the fix never took effect live.
+    // Matching on the assigned Page Template instead is slug-proof.
+    $template = get_page_template_slug();
+    if ($template === 'page-geyser-repair-vs-replacement.php') {
         return 'Not sure whether to repair or replace your geyser? A practical cost and decision guide for Mondeor and Johannesburg South homeowners, from PIRB registered plumbers.';
     }
-    if ($wp_query->is_page('plumbing-emergency-gauteng')) {
+    if ($template === 'page-plumbing-emergency-gauteng.php') {
         return 'Burst pipe or flooding in Mondeor or Johannesburg South? Here\'s exactly what to do before help arrives — from PIRB registered plumbers, available 24/7.';
     }
     return 'PIRB registered plumbers serving Mondeor and Johannesburg South. 24/7 emergency plumbing, no call-out fee. Call ' . gp_phone() . '.';
@@ -766,7 +777,7 @@ function gp_create_all_pages() {
         'leak-detection' => ['Leak Detection', 'Leak detection in Mondeor and Johannesburg South. Hidden water and pipe leaks found fast using proper equipment, not guesswork. Call 078 300 2813.'],
         'drain-specialists' => ['Drain Specialists', 'Drain specialists serving Mondeor and Johannesburg South. Blocked, slow or smelly drains cleared properly the first time. Call 078 300 2813.'],
         'drain-camera-inspections' => ['Drain Camera Inspections', 'Drain camera inspections in Mondeor and Johannesburg South. See exactly what\'s wrong before any digging starts. Call 078 300 2813 to book.'],
-        'heat-pumps' => ['Heat Pumps', 'Heat pump supply and installation in Mondeor and Johannesburg South. Energy-efficient hot water for homes and businesses. Call 078 300 2813.'],
+        'heat-pumps' => ['Heat Pump Installation', 'Heat pump supply and installation in Mondeor and Johannesburg South. Energy-efficient hot water for homes and businesses. Call 078 300 2813.'],
         'gas-geyser-installations' => ['Gas Geyser Supply & Installations', 'Gas geyser supply and installation in Mondeor and Johannesburg South. Certified installs, compliance paperwork included. Call 078 300 2813.'],
         'water-filtration' => ['Water Filtration & Purification Systems', 'Water filtration and purification systems installed across Mondeor and Johannesburg South. Cleaner water at every tap. Call 078 300 2813 for options.'],
         'maintenance-contracts' => ['Maintenance Contracts', 'Plumbing maintenance contracts for homes, complexes and businesses in Johannesburg South. Scheduled servicing, priority call-outs. Call 078 300 2813.'],
