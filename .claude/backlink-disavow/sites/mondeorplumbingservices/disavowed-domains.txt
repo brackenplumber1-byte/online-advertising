@@ -45,3 +45,85 @@ fastlifesite.com
 lorentius.com
 smartstimer.com
 theforbestimes.com
+
+# 2026-12-06 deeper pass (requested alongside the same pass on
+# 247plumbersgp): pulled the full current backlink list (167 links,
+# 105 ref domains, up from 159/~48 at the last check) across 3 pages
+# instead of relying on whatever the API returned first. Two findings:
+#
+# (1) 41 MORE domains on the same "Premium PBN & Link Building"
+# disposable-domain network already disavowed above -- same title/
+# anchor template, dofollow, URL pattern /all/<n>/<n>.html (a few use
+# a slightly different /854/30.html or /836/17.html numbering but same
+# exact template text). This network drips new domains constantly, as
+# documented; expected growth, not a new threat.
+bharatkabhraman.com
+betulcrime.com
+bestnz-poker-casinoslot.com
+bestwebtechs1234.site
+cgpa2percentag.com
+chathamciderworks.com
+clifflisting.com
+coruzants.com
+deytoncamp.com
+digitalchatni.com
+dupurgeniefr.com
+fashionclothingnews.com
+fletcherrld.com
+hallofflamez.com
+highschoolbasketballslotonline.com
+homesforsaleoldgreenwichct.com
+hotonlinegaming.com
+journeyofgiants.com
+kkinsider.com
+lawyerinjeddah.com
+libyanatravel.com
+m98ufa.com
+maindisinisaja.online
+marinasone.com
+masihnyata.com
+mediaboooster.com
+megapersonaly.com
+mentari77asli.com
+merrigoldfinance.com
+onlineslotonlineweekly.com
+onvaxs.com
+plrdownloadshub.com
+quotesblom.com
+southfwb.com
+sudutnarasi.com
+techbumppy.com
+thedigitalhowto.com
+themicrodigits.com
+toponlinegamblingcasinos.online
+wiki-park.com
+aloysionunes.com
+
+# (2) The "seo domain research" disposable-domain scraper cluster also
+# just identified on 247plumbersgp is present here too -- identical
+# domain.php?part=.../domain/list.php?part=... template, anchor text
+# is just the bare target domain, nofollow, spam_score 4-80. 4 of
+# these domains (wants.cfd, knows.monster, seol.store,
+# seodomains.website) are the literal SAME domains already confirmed
+# on 247plumbersgp days earlier -- same rotating network hitting
+# multiple sites in this portfolio. Spot-checked vickys.design (the
+# highest spam_score, 80): connection fails outright, dead domain,
+# consistent with the disposable-domain pattern.
+bitcoinmix.biz
+knows.monster
+openarticle.in
+seodomains.website
+seol.store
+vickys.design
+wants.cfd
+zhanhao.online
+
+# NOT disavowed (checked, genuine): bizcommunity.com (already
+# confirmed legitimate, unchanged), plus linkcentre.com, findmy.co.za,
+# topreviews.co.za, biznizdirectory.co.za, business.co.za,
+# bestdirectory.co.za, plumber.web.za, tradepages.co.za,
+# plumbernearme.co.za, yobiz.co.za, johannesburg.pro and
+# yebobusiness.co.za -- all real South African business/plumbing
+# directory listings, not spam. No Google-CSE-redirect pattern or
+# "wholesale jerseys" scraper cluster (both seen on 247plumbersgp)
+# showed up here at all.
