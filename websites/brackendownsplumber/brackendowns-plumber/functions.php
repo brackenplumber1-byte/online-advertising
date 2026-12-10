@@ -325,7 +325,12 @@ function gp_build_page_title() {
     }
     if ($wp_query->is_singular('gp_area')) {
         $area = get_post_meta(get_the_ID(), 'gp_area_name', true) ?: get_the_title();
-        return 'Plumber in ' . $area . ' | 24/7 Service | Brackendowns Plumber';
+        // "Marais Steyn Park" (the longest served area name) pushed this
+        // past 65 chars with the "| 24/7 Service" segment included,
+        // flagged as "title tag too long" in Ubersuggest's site audit.
+        // Dropped that segment -- every area name now stays well under
+        // the limit, and "24/7" is still prominent in the page content.
+        return 'Plumber in ' . $area . ' | Brackendowns Plumber';
     }
     if ($wp_query->is_singular('post')) {
         $t = get_the_title();
