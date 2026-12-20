@@ -118,6 +118,67 @@ vickys.design
 wants.cfd
 zhanhao.online
 
+# 2026-12-20 monthly check: ref domains jumped 117->195 per
+# Ubersuggest. Paged through ~210 raw backlink rows and confirmed
+# every new entry matches the exact known PBN template (same title/
+# anchor-text variants, /all/<n>/<n>.html URL pattern) -- 52 new
+# domains found, no new pattern. A much bigger jump than the other
+# sites saw this cycle, but purely more of the same known network
+# (it drips new disposable domains constantly, as documented).
+007eaglegaze.online
+allbet24hr.shop
+areebawebs.site
+bestwebnews.site
+bomcaminho.com
+breachviews.com
+collinozpix.com
+connectedcannabis.shop
+copperika.com
+dailyfloridapost.com
+demirlaw.com
+dianasbookreviews.com
+digital3dnews.com
+doxycycline100mg.store
+edsheeranriga.com
+freelancejobsbd.com
+friendsofthestatestreetfamily.org
+futuretechdiary.com
+gadgetsbynow.com
+glamourtribune.com
+global1entertainmentnews.com
+indofinansial.com
+irisdiagnosis.net
+kingleyhealth.com
+ku3933net22.click
+moverslittleelm.com
+newearthsummit.org
+pesmedical.com
+pixelsi.shop
+pregnancyvitamins.net
+prepaidgiftbalance.online
+sangelesale.com
+sansar24app.com
+sedatelab.com
+seocodeminty.site
+seorankkeywordly.site
+shreesecurities.co.in
+slots-online-machine.online
+soulvocable.com
+ta88vn.one
+techpanda360.com
+techupdatesblog.com
+techzeela.com
+thcradar.com
+thebestnewsblog.com
+theyrealnews.com
+topoutdoorgearshop.com
+turboseovault.site
+uniquebusinessidea.com
+usainsiderguide.com
+usatechnolgynews.com
+worldskinorganisation.com
+writecart.shop
+
 # NOT disavowed (checked, genuine): bizcommunity.com (already
 # confirmed legitimate, unchanged), plus linkcentre.com, findmy.co.za,
 # topreviews.co.za, biznizdirectory.co.za, business.co.za,

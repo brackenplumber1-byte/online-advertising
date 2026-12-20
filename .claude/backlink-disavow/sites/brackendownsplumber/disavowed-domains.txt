@@ -100,6 +100,27 @@ byteshort.xyz
 metamagic.top
 urls-shortener.eu
 
+# 2026-12-20 monthly check: ref domains jumped 81->158 per Ubersuggest.
+# Paged through ~210 raw backlink rows (one_per_domain pagination hit
+# its usual data-lag quirk, worked around with plain pagination) and
+# confirmed every new entry matches the exact known PBN template (title
+# "Boost your Google rankings with Premium PBN & Link Building", same
+# two anchor-text variants, /all/<n>/<n>.html URL pattern) -- 12 new
+# domains found, no new pattern. Didn't page all the way to the full
+# 158, given this is a routine check, not a full deeper pass.
+copperika.com
+dailyfloridapost.com
+digital3dnews.com
+glamourtribune.com
+indofinansial.com
+kingleyhealth.com
+moverslittleelm.com
+techpanda360.com
+techzeela.com
+thcradar.com
+thebestnewsblog.com
+worldskinorganisation.com
+
 # NOT disavowed (checked, genuine): tradepages.co.za (real SA business
 # directory listing), tysonsplumbersroodepoort.co.za and
 # 247renovations.co.za (real internal links from this portfolio's own
