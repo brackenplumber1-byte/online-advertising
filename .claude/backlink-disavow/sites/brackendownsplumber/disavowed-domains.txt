@@ -121,6 +121,80 @@ thcradar.com
 thebestnewsblog.com
 worldskinorganisation.com
 
+# 2026-12-23 deeper pass: full one_per_domain pull (158 of 172 ref
+# domains, first full re-verification since Dec 6). 65 more domains on
+# the same PBN network -- 64 matching the usual trophy-emoji template,
+# plus sansar24app.com (same network's "professional niche edit
+# links..." anchor variant, just missing the trophy-emoji title this
+# time). Several of these (breachviews.com, dailyfloridapost.com-style
+# names) are the same rotating-domain cluster already seen hitting
+# 247plumbersgp and mondeor.
+007eaglegaze.online
+1plusgame.online
+888ph.online
+allbet24hr.shop
+answebtechs.site
+answebtechs1.site
+asalwebtechs1.site
+asalwebtechs11.site
+bestirishcasinoonline.online
+bestonlinecasinogamescanada.online
+bestonlinecasinomexico.online
+bestseoquill.site
+bestwebnews.site
+bestwebs12341.site
+bigassstadiumtourmerch.store
+bomcaminho.com
+breachviews.com
+casinogamingsites.online
+casinoonlinecrazytime.online
+casinosthatpayrealcash.online
+clinto.shop
+connectedcannabis.shop
+dezax.shop
+dianasbookreviews.com
+doxycycline100mg.store
+drobo.shop
+edsheeranriga.com
+fioro.shop
+florta.shop
+friendsofthestatestreetfamily.org
+gadgetsbynow.com
+global1entertainmentnews.com
+gumushaneescorton.shop
+irisdiagnosis.net
+junip.shop
+kalio.shop
+ku3933net22.click
+luminko.shop
+newearthsummit.org
+nimpa.shop
+onlinegamblingbonus.online
+onlinelivecasinouk.online
+peska.shop
+pixelsi.shop
+plako.shop
+pokies-slots-online.online
+pregnancyvitamins.net
+prepaidgiftbalance.online
+realwinningonlinecasino.online
+russellcommission.org
+sansar24app.com
+sedatelab.com
+seocodeminty.site
+seorankkeywordly.site
+shreesecurities.co.in
+soulvocable.com
+ta88vn.one
+theyrealnews.com
+top5casino.online
+topoutdoorgearshop.com
+topratedonlinecasinousa.online
+turboseovault.site
+uniquebusinessidea.com
+usainsiderguide.com
+writecart.shop
+#
 # NOT disavowed (checked, genuine): tradepages.co.za (real SA business
 # directory listing), tysonsplumbersroodepoort.co.za and
 # 247renovations.co.za (real internal links from this portfolio's own

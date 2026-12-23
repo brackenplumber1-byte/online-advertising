@@ -179,12 +179,55 @@ usatechnolgynews.com
 worldskinorganisation.com
 writecart.shop
 
+# 2026-12-23 deeper pass: full one_per_domain pull (all 195 ref
+# domains, first full re-verification since Dec 6/Dec 20 -- earlier
+# checks only covered ~71% of this list). 36 more domains: 35 on the
+# same trophy-emoji PBN template, plus takes.homes (the same "seo
+# domain research" disposable-domain scraper cluster already found on
+# 247plumbersgp, confirming this rotating network hits here too):
+1plusgame.online
+888ph.online
+answebtechs.site
+answebtechs1.site
+bestirishcasinoonline.online
+bestonlinecasinogamescanada.online
+bestonlinecasinomexico.online
+bestseoquill.site
+bestwebs12341.site
+bigassstadiumtourmerch.store
+casinogamingsites.online
+casinopopular.online
+casinosthatpayrealcash.online
+dezax.shop
+drobo.shop
+fioro.shop
+florta.shop
+gumushaneescorton.shop
+kalio.shop
+lazil.shop
+luckycandles.shop
+luminko.shop
+musicgadgets.shop
+nimpa.shop
+onlinegamblingbonus.online
+onlinelivecasinouk.online
+perfectsleep.shop
+peska.shop
+plako.shop
+realwinningonlinecasino.online
+russellcommission.org
+takes.homes
+topratedonlinecasinocanada.online
+topratedonlinecasinousa.online
+ultimateparts.shop
+walkerfurniture.shop
+
 # NOT disavowed (checked, genuine): bizcommunity.com (already
 # confirmed legitimate, unchanged), plus linkcentre.com, findmy.co.za,
 # topreviews.co.za, biznizdirectory.co.za, business.co.za,
 # bestdirectory.co.za, plumber.web.za, tradepages.co.za,
-# plumbernearme.co.za, yobiz.co.za, johannesburg.pro and
-# yebobusiness.co.za -- all real South African business/plumbing
+# plumbernearme.co.za, yobiz.co.za, johannesburg.pro, mylocallink.co.za
+# and yebobusiness.co.za -- all real South African business/plumbing
 # directory listings, not spam. No Google-CSE-redirect pattern or
 # "wholesale jerseys" scraper cluster (both seen on 247plumbersgp)
 # showed up here at all.
