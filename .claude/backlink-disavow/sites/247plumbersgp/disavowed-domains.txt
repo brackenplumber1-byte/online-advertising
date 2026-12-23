@@ -297,9 +297,126 @@ pesonamorowaliutara.info
 sofinefancy.com
 troch.michem.be
 
+# 2026-12-23 deeper pass: 87 more disposable domains from the same
+# "Premium PBN & Link Building" trophy-emoji network (confirmed via
+# full one_per_domain pull covering domain_inlink_rank 1-95, the first
+# time the whole range has been re-verified since the Dec 6 baseline).
+007eaglegaze.online
+1plusgame.online
+adventureoutlet.shop
+allbet24hr.shop
+answebtechs.site
+answebtechs1.site
+areebawebs.site
+asalwebtechs1.site
+asalwebtechs11.site
+bestirishcasinoonline.online
+bestonlinecasinogamescanada.online
+bestonlinecasinomexico.online
+bestseoquill.site
+bestwebnews.site
+bestwebs12341.site
+bigassstadiumtourmerch.store
+breachviews.com
+casinogamingsites.online
+casinoonlinecrazytime.online
+casinopopular.online
+casinosthatpayrealcash.online
+clinto.shop
+connectedcannabis.shop
+cralto.shop
+crystelfox.com
+dailyfloridapost.com
+demirlaw.com
+dezax.shop
+digital3dnews.com
+doxycycline100mg.store
+edsheeranriga.com
+eliteboutique.shop
+elitesmm.shop
+filmizleten.com
+fioro.shop
+florta.shop
+freelancejobsbd.com
+freshwood.shop
+friendsofthestatestreetfamily.org
+futuretechdiary.com
+gadgetsbynow.com
+glamourtribune.com
+global1entertainmentnews.com
+gumushaneescorton.shop
+hirestaff.shop
+innovistahub.com
+irisdiagnosis.net
+junip.shop
+kalio.shop
+kingleyhealth.com
+learnyoga.shop
+luminko.shop
+newearthsummit.org
+nimpa.shop
+onlinegamblingbonus.online
+onlinelivecasinouk.online
+peska.shop
+pixelsi.shop
+plako.shop
+pregnancyvitamins.net
+prepaidgiftbalance.online
+quiblo.shop
+realwinningonlinecasino.online
+regalfashion.shop
+russellcommission.org
+sansar24app.com
+saudihospitals.net
+sedatelab.com
+seocodeminty.site
+seorankkeywordly.site
+soulvocable.com
+storythreads.shop
+ta88vn.one
+techpanda360.com
+techzeela.com
+thebestnewsblog.com
+theyrealnews.com
+top5casino.online
+topoutdoorgearshop.com
+topratedonlinecasinocanada.online
+topratedonlinecasinousa.online
+umbrellafactory.shop
+uniquebusinessidea.com
+usainsiderguide.com
+vapebeginners.com
+worldskinorganisation.com
+writecart.shop
+#
+# 3c. Same 2026-12-23 pass: 3 new low-rank dofollow scraper domains,
+# different signature from the trophy network (title is a random
+# unrelated domain name or casino-bonus spam page, anchor is just the
+# bare target URL/domain) -- same style as the old 2019 "wholesale NFL
+# jerseys" spam-blog cluster in section 3b above, just newer instances.
+8pw.ru
+cerasus-media.com
+fun88es.com
+#
 # NOT disavowed (checked and ruled genuine/harmless, not spam):
 # bizcommunity.com (same real SA business-directory listing already
 # confirmed legitimate for mondeorplumbingservices), client.paltalk.com
 # and anonym.to (isolated low-spam-score redirect-wrapper artifacts,
 # same harmless category as the Google CSE pattern but single
-# instances -- not worth the file bloat).
+# instances -- not worth the file bloat). Also checked this pass: the
+# ~30 genuine SA/global business-directory citations (4mark.net,
+# angelsdirectory.com, askmap.net, attest.africa, biznizdirectory.co.za,
+# bizzectory.com, business.co.za, entrepo.co.za, freelistingusa.com,
+# fyple.co.za, getlisteduae.com, iformative.com, locatefamily.com,
+# midrandplumbers.co.za, mycityinfo.co.za, plumbernearme.co.za,
+# property4u.co.za, sabusinessfind.co.za, shopshours.co.za,
+# southafricamap.co.za, storeboard.com, tradepages.co.za,
+# uptasker.co.za, usbusinessdirectorylistings.com, 1businessworld.com,
+# pdns.daloo.de, similars.net, thecollectivity.org, loaded-studio.com)
+# -- real NAP citations/listings naming the business by name, not a
+# spam pattern. Plus the two sister-site cross-links (247renovations.co.za,
+# tysonsplumbersroodepoort.co.za) and the separate nofollow
+# "geyser installation cost plumbing services" anchor cluster
+# (accurate.homes, acompany.store, appsonly.website, beam.lat,
+# evna.care) -- all nofollow, same no-action policy as tysons' Dark
+# Side/Telegram network.
