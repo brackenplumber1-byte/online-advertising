@@ -2,3 +2,4 @@ date,new_spam_domains_found,total_disavowed,action,notes
 2026-11-22,0,0,no_action,"Still zero backlinks (DA 1) -- nothing to check, consistent with the 2026-10-11 baseline."
 2026-12-20,0,0,no_action,"Still zero backlinks per Ubersuggest (DA 1) -- consistent with every prior check. This site's domain-level Ubersuggest data is known-unreliable (see keyword-tracking README -- real GSC traffic exists despite Ubersuggest showing nothing), so this is expected, not a red flag."
 2026-12-23,0,0,no_action,"Ad-hoc user-requested check. Still zero backlinks per Ubersuggest (DA 1), as always for this site."
+2026-12-23,0,0,no_action,"Requested fresh deeper pass, same day as the other 4 sites. Re-confirmed overview still 0 backlinks/0 ref domains -- there is nothing a deeper pull can find; this site's domain-level Ubersuggest data stays at zero regardless (known-unreliable, see keyword-tracking README). No further action possible here via this tool."
